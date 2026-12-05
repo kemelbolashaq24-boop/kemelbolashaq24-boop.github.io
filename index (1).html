@@ -1,0 +1,2070 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kemel Bolashaq Foundation — Басты бет | Стипендиялық жоба</title>
+  <meta name="description" content="«Kemel Bolashaq Foundation» қоғамдық қорының мақсаттары мен болашақ мұғалімдерді қолдауға негізделген «Kemel Bolashaq» стипендиялық жобасы.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="kk_KZ">
+  <meta property="og:title" content="Kemel Bolashaq стипендиялық жобасы | Kemel Bolashaq Foundation">
+  <meta property="og:description" content="Білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобалар. Үш тіл, кәсіби біліктілік және практика.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f4f7fc;
+      --bg-tint: #eef3fa;
+      --surface: #ffffff;
+      --surface-glass: rgba(255, 255, 255, 0.88);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --navy: #051e40;
+      --navy-mid: #0b2859;
+      --navy-light: #1f4eb4;
+      --gold: #e8b22d;
+      --gold-hover: #d49e1a;
+      --gold-soft: rgba(232, 178, 45, 0.14);
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --border-light: #dbeafe;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --ok-bd: #bbf7d0;
+      --warn: #92400e;
+      --warn-bg: #fffbeb;
+      --warn-bd: #fde68a;
+      --err: #b91c1c;
+      --err-bg: #fef2f2;
+      --err-bd: #fecaca;
+      --shadow-sm: 0 2px 8px -2px rgba(5, 30, 64, 0.06);
+      --shadow-md: 0 12px 28px -8px rgba(5, 30, 64, 0.08);
+      --shadow-lg: 0 20px 40px -14px rgba(5, 30, 64, 0.12);
+      --radius-sm: 12px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --tr: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      color-scheme: light;
+    }
+
+    [data-theme="dark"] {
+      --bg: #071120;
+      --bg-soft: #0b192e;
+      --bg-tint: #102340;
+      --surface: #0f213c;
+      --surface-glass: rgba(15, 33, 60, 0.9);
+      --text: #f8fafc;
+      --text-muted: #cbd5e1;
+      --text-subtle: #94a3b8;
+      --navy: #f8fafc;
+      --navy-mid: #93c5fd;
+      --navy-light: #60a5fa;
+      --gold: #e8b22d;
+      --gold-hover: #f3c142;
+      --gold-soft: rgba(232, 178, 45, 0.18);
+      --border: #1e3557;
+      --border-strong: #2d4a75;
+      --border-light: #1e3a6d;
+      --ok: #4ade80;
+      --ok-bg: rgba(21, 128, 61, 0.2);
+      --ok-bd: rgba(74, 222, 128, 0.35);
+      --warn: #fcd34d;
+      --warn-bg: rgba(146, 64, 14, 0.25);
+      --warn-bd: rgba(252, 211, 77, 0.35);
+      --err: #f87171;
+      --err-bg: rgba(185, 28, 28, 0.22);
+      --err-bd: rgba(248, 113, 113, 0.38);
+      --shadow-sm: 0 2px 8px -2px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 12px 28px -8px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 20px 40px -14px rgba(0, 0, 0, 0.65);
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color var(--tr), color var(--tr);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    img { max-width: 100%; display: block; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 10px; background: #051e40; color: #fff;
+      padding: 10px 16px; border-radius: var(--radius-sm); z-index: 200; font-weight: 600;
+    }
+    .skip-link:focus { left: 16px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      background: var(--surface-glass);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color var(--tr), border-color var(--tr);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-logo { height: 38px; width: auto; object-fit: contain; }
+    .logo-dark-only { display: none; }
+    [data-theme="dark"] .logo-light-only { display: none; }
+    [data-theme="dark"] .logo-dark-only { display: block; }
+
+    .brand-fallback { display: inline-flex; align-items: center; gap: 10px; }
+    .brand-shield {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: linear-gradient(135deg, #1f4eb4, #0b2859); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.85rem; letter-spacing: 0.04em;
+      border: 1px solid rgba(232, 178, 45, 0.45);
+    }
+    .brand-txt { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-txt strong { font-size: 0.94rem; color: var(--navy); }
+    .brand-txt span { font-size: 0.72rem; font-weight: 600; color: var(--text-subtle); }
+
+    .main-nav { display: flex; align-items: center; gap: 6px; }
+    .nav-link {
+      padding: 8px 13px; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 600;
+      color: var(--text-muted); transition: all var(--tr); position: relative;
+    }
+    .nav-link:hover { color: var(--navy); background: var(--bg-soft); }
+    .nav-link.active { color: var(--navy); background: var(--gold-soft); font-weight: 700; }
+    .nav-link.active::after {
+      content: ""; position: absolute; bottom: 4px; left: 13px; right: 13px; height: 2px;
+      border-radius: 2px; background: var(--gold);
+    }
+
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .icon-btn {
+      width: 42px; height: 42px; border-radius: var(--radius-sm); border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all var(--tr);
+    }
+    .icon-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); border-color: var(--gold); }
+    .menu-toggle { display: none; }
+    @media (max-width: 980px) {
+      .main-nav { display: none; }
+      .menu-toggle { display: inline-flex; }
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-size: 0.92rem; font-weight: 700;
+      cursor: pointer; transition: transform 0.22s var(--tr), background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      text-align: center; line-height: 1.25; border: 1px solid transparent;
+      user-select: none;
+    }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; }
+
+    .btn-gold {
+      background: var(--gold); color: #051e40; border-bottom: 3px solid #b88612;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 4px 12px rgba(232, 178, 45, 0.28);
+    }
+    .btn-gold:hover:not(:disabled) {
+      background: var(--gold-hover); transform: translateY(-2px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 8px 18px rgba(232, 178, 45, 0.36);
+    }
+    .btn-gold:active:not(:disabled) {
+      transform: translateY(2px);
+      border-bottom-width: 1px;
+      box-shadow: none;
+    }
+
+    .btn-navy {
+      background: #1f4eb4; color: #ffffff; border-bottom: 3px solid #0b2859;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.22), var(--shadow-sm);
+    }
+    [data-theme="dark"] .btn-navy {
+      background: #1e40af; border-bottom: 3px solid #0f172a;
+    }
+    .btn-navy:hover:not(:disabled) {
+      background: #1a4299; transform: translateY(-2px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), var(--shadow-md);
+    }
+    .btn-navy:active:not(:disabled) {
+      transform: translateY(2px);
+      border-bottom-width: 1px;
+      box-shadow: none;
+    }
+
+    .btn-outline {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border-strong); border-bottom: 3px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.5);
+    }
+    .btn-outline:hover:not(:disabled) {
+      border-color: var(--navy-light); border-bottom-color: var(--navy-light);
+      transform: translateY(-2px); box-shadow: var(--shadow-sm);
+    }
+    .btn-outline:active:not(:disabled) {
+      transform: translateY(2px);
+      border-bottom-width: 1px;
+      box-shadow: none;
+    }
+
+    .drawer-backdrop {
+      position: fixed; inset: 0; background: rgba(5, 30, 64, 0.45); backdrop-filter: blur(4px);
+      z-index: 80; opacity: 0; pointer-events: none; transition: opacity var(--tr);
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; width: min(320px, 86vw);
+      background: var(--surface); border-left: 1px solid var(--border);
+      z-index: 90; padding: 22px 20px; display: flex; flex-direction: column; gap: 16px;
+      transform: translateX(100%); transition: transform var(--tr); box-shadow: var(--shadow-lg);
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .drawer-links { display: flex; flex-direction: column; gap: 4px; }
+    .drawer-links a { padding: 12px 14px; border-radius: var(--radius-sm); font-weight: 600; color: var(--text-muted); transition: all var(--tr); }
+    .drawer-links a.active, .drawer-links a:hover { background: var(--gold-soft); color: var(--navy); }
+
+    main { flex: 1; }
+    .page-view { display: none; }
+    .page-view.active { display: block; }
+    .page-title-focus:focus { outline: none; }
+
+    .page-view.active .stagger-1 { animation: gentleReveal 0.55s var(--tr) both; animation-delay: 0.04s; }
+    .page-view.active .stagger-2 { animation: gentleReveal 0.55s var(--tr) both; animation-delay: 0.12s; }
+    .page-view.active .stagger-3 { animation: gentleReveal 0.55s var(--tr) both; animation-delay: 0.20s; }
+    .page-view.active .stagger-4 { animation: gentleReveal 0.55s var(--tr) both; animation-delay: 0.28s; }
+    .page-view.active .reveal-sec { animation: gentleReveal 0.6s var(--tr) both; animation-delay: 0.16s; }
+
+    @keyframes gentleReveal {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-home {
+      position: relative;
+      padding: 72px 0 80px;
+      background:
+        radial-gradient(circle at 88% 15%, rgba(31, 78, 180, 0.06), transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(232, 178, 45, 0.08), transparent 45%),
+        linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .hero-home::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 4L60 32L32 60L4 32Z' fill='none' stroke='%230b2859' stroke-width='1' stroke-opacity='0.035'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    [data-theme="dark"] .hero-home::before {
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 4L60 32L32 60L4 32Z' fill='none' stroke='%23ffffff' stroke-width='1' stroke-opacity='0.035'/%3E%3C/svg%3E");
+    }
+
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 44px; align-items: center; position: relative; z-index: 1; }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: var(--gold-soft); border: 1px solid rgba(232, 178, 45, 0.38);
+      color: var(--navy); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 18px;
+    }
+    .eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+
+    h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.14; letter-spacing: -0.025em; margin: 0 0 18px; color: var(--navy); font-weight: 800; }
+    .lead { font-size: 1.06rem; color: var(--text-muted); margin: 0 0 28px; max-width: 620px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hero-panel {
+      background: var(--surface-glass); backdrop-filter: blur(16px);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-lg); position: relative;
+    }
+    .hero-panel::before {
+      content: ""; position: absolute; top: 0; left: 28px; right: 28px; height: 4px; border-radius: 0 0 4px 4px;
+      background: linear-gradient(90deg, #1f4eb4, #0b2859, #e8b22d);
+    }
+    .panel-tag { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--navy-light); }
+    .panel-title { font-size: 1.32rem; font-weight: 800; margin: 6px 0 10px; color: var(--navy); }
+    .panel-meta { display: grid; gap: 12px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--border-light); }
+    .panel-meta-item { display: flex; align-items: flex-start; gap: 12px; font-size: 0.9rem; }
+    .icon-box {
+      width: 38px; height: 38px; border-radius: var(--radius-sm); background: var(--bg-soft); border: 1px solid var(--border-light);
+      color: var(--navy-light); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+
+    .page-hero { padding: 54px 0 46px; background: var(--bg-soft); border-bottom: 1px solid var(--border); }
+    .page-hero-split { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+
+    .section { padding: 72px 0; }
+    .section-soft { background: var(--bg-soft); border-block: 1px solid var(--border); }
+    .section-head { margin-bottom: 36px; max-width: 720px; }
+    .section-kicker {
+      display: inline-block; font-size: 0.75rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--navy-light); margin-bottom: 8px;
+    }
+    h2 { font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2; margin: 0 0 10px; color: var(--navy); font-weight: 800; letter-spacing: -0.02em; }
+    .section-sub { margin: 0; color: var(--text-muted); font-size: 1rem; }
+
+    .grid-2 { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .grid-3 { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .grid-4 { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 26px; box-shadow: var(--shadow-sm); transition: all var(--tr);
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border-strong); }
+    .card h3 { margin: 14px 0 8px; font-size: 1.12rem; color: var(--navy); font-weight: 700; }
+    .card p { margin: 0; color: var(--text-muted); font-size: 0.94rem; }
+
+    .stats-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--gold);
+      border-radius: var(--radius-md); padding: 22px 24px; box-shadow: var(--shadow-sm); transition: all var(--tr);
+    }
+    .stat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .stat-num { font-size: 2.3rem; font-weight: 800; color: var(--navy); line-height: 1.05; letter-spacing: -0.03em; }
+    .stat-label { margin-top: 6px; font-size: 0.88rem; color: var(--text-muted); font-weight: 600; }
+
+    .split-layout { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    @media (max-width: 860px) { .split-layout { grid-template-columns: 1fr; } }
+
+    .timeline { position: relative; display: grid; gap: 20px; padding-left: 28px; border-left: 2px solid var(--border-light); }
+    .timeline-step {
+      position: relative; background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-md); padding: 20px 22px; box-shadow: var(--shadow-sm); transition: all var(--tr);
+    }
+    .timeline-step:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+    .timeline-step::before {
+      content: attr(data-step); position: absolute; left: -43px; top: 20px; width: 28px; height: 28px;
+      border-radius: 50%; background: var(--surface); color: var(--navy-light); font-weight: 800; font-size: 0.82rem;
+      display: flex; align-items: center; justify-content: center; border: 2px solid var(--border-strong); transition: all var(--tr);
+    }
+    .timeline-step:hover::before { background: var(--gold); border-color: var(--gold); color: #051e40; }
+
+    .tier-tabs-nav {
+      display: inline-flex; flex-wrap: wrap; gap: 8px; background: var(--bg-tint);
+      padding: 6px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .tier-tab-btn {
+      padding: 10px 22px; border-radius: var(--radius-sm); border: 1px solid transparent; background: transparent;
+      color: var(--text-muted); font-weight: 700; font-size: 0.92rem; cursor: pointer; transition: all var(--tr);
+    }
+    .tier-tab-btn:hover { color: var(--navy); }
+    .tier-tab-btn.active,
+    .tier-tab-btn[aria-selected="true"] {
+      background: var(--surface);
+      color: var(--navy);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-sm);
+    }
+    .tier-panel {
+      display: none; background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--gold);
+      border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-md);
+    }
+    .tier-panel.active { display: block; animation: gentleReveal 0.3s var(--tr) both; }
+
+    details.faq-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      padding: 20px 24px; box-shadow: var(--shadow-sm); transition: all var(--tr);
+    }
+    details.faq-box[open] { border-color: var(--navy-light); box-shadow: var(--shadow-md); }
+    details.faq-box summary {
+      font-weight: 700; color: var(--navy); cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    details.faq-box summary::-webkit-details-marker { display: none; }
+    details.faq-box p { margin: 12px 0 0; color: var(--text-muted); font-size: 0.94rem; }
+
+    .cta-ribbon {
+      background: linear-gradient(135deg, var(--bg-soft) 0%, var(--gold-soft) 100%);
+      border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 40px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; box-shadow: var(--shadow-md);
+    }
+
+    .calc-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 30px; box-shadow: var(--shadow-md); }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field label { font-size: 0.85rem; font-weight: 700; color: var(--navy); }
+    .input, .select, .textarea {
+      width: 100%; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong);
+      background: var(--bg); color: var(--text); font-size: 0.95rem; transition: all var(--tr);
+    }
+    .input:focus, .select:focus { border-color: var(--navy-light); outline: none; box-shadow: 0 0 0 3px rgba(31, 78, 180, 0.12); }
+    .input.invalid, .select.invalid { border-color: var(--err); background: var(--err-bg); }
+    .field-error { font-size: 0.8rem; color: var(--err); font-weight: 600; min-height: 1.1em; }
+    .field-hint { font-size: 0.8rem; color: var(--text-subtle); }
+
+    .alert-box { margin-top: 16px; padding: 14px 18px; border-radius: var(--radius-sm); font-size: 0.92rem; font-weight: 600; border: 1px solid transparent; }
+    .alert-ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok-bd); }
+    .alert-warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-bd); }
+    .alert-err { background: var(--err-bg); color: var(--err); border-color: var(--err-bd); }
+
+    .stepper-wrap {
+      max-width: 760px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-md);
+    }
+    @media (max-width: 600px) { .stepper-wrap { padding: 22px 18px; } }
+    .progress-header { margin-bottom: 26px; }
+    .progress-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+    .progress-pill { height: 6px; border-radius: 99px; background: var(--bg-tint); transition: background-color var(--tr); }
+    .progress-pill.done { background: var(--gold); }
+    .progress-pill.current { background: var(--navy-light); }
+    .step-pane { display: none; }
+    .step-pane.active { display: block; animation: gentleReveal 0.25s var(--tr) both; }
+
+    .radio-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .radio-card {
+      border: 1.5px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px 18px; cursor: pointer;
+      display: flex; align-items: center; gap: 12px; font-weight: 700; background: var(--bg); transition: all var(--tr);
+    }
+    .radio-card:hover { border-color: var(--navy-light); }
+    .radio-card.selected { border-color: var(--gold); background: var(--gold-soft); color: var(--navy); }
+
+    .review-table { width: 100%; border-collapse: collapse; margin: 14px 0 22px; font-size: 0.92rem; }
+    .review-table tr { border-bottom: 1px solid var(--border); }
+    .review-table th { text-align: left; padding: 10px 8px; color: var(--text-subtle); font-weight: 600; width: 42%; }
+    .review-table td { padding: 10px 8px; font-weight: 700; color: var(--navy); }
+
+    dialog.policy-dialog {
+      max-width: 620px; width: calc(100% - 32px); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      background: var(--surface); color: var(--text); padding: 28px; box-shadow: var(--shadow-lg);
+    }
+    dialog.policy-dialog::backdrop { background: rgba(5, 30, 64, 0.55); backdrop-filter: blur(4px); }
+
+    .site-footer {
+      background: var(--bg-soft); color: var(--text); padding: 52px 0 36px; margin-top: auto; border-top: 1px solid var(--border);
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+    @media (max-width: 800px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-title { color: var(--navy); font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 12px; }
+    .footer-links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 0.9rem; }
+    .footer-links a:hover { color: var(--navy-light); font-weight: 600; }
+    .footer-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; font-size: 0.84rem; color: var(--text-subtle); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Негізгі мазмұнға өту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" aria-label="Kemel Bolashaq Foundation — Басты бет">
+        <img class="brand-logo logo-light-only" src="KBF%20(1).png" alt="Kemel Bolashaq Foundation логотипі" onerror="this.style.display='none';this.nextElementSibling.style.display='none';document.getElementById('brandFallback').style.display='inline-flex';">
+        <img class="brand-logo logo-dark-only" src="KBF%20(1).png" alt="Kemel Bolashaq Foundation логотипі" onerror="this.style.display='none';document.getElementById('brandFallback').style.display='inline-flex';">
+        <span id="brandFallback" class="brand-fallback" style="display:none">
+          <span class="brand-shield" aria-hidden="true">KBF</span>
+          <span class="brand-txt">
+            <strong>KEMEL BOLASHAQ</strong>
+            <span>Стипендиялық жобасы</span>
+          </span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Негізгі мәзір">
+        <a href="#/" class="nav-link active" data-route="/" aria-current="page">Басты бет</a>
+        <a href="#/joba" class="nav-link" data-route="/joba">Жоба</a>
+        <a href="#/talaptar" class="nav-link" data-route="/talaptar">Талаптар</a>
+        <a href="#/qabyldau" class="nav-link" data-route="/qabyldau">Қабылдау</a>
+        <a href="#/qauymdastyq" class="nav-link" data-route="/qauymdastyq">Қауымдастық</a>
+        <a href="#/qor" class="nav-link" data-route="/qor">Қор туралы</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Күн немесе түн режимін ауыстыру" title="Күн / Түн режимі">
+          <svg id="iconSun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="iconMoon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#/qosyl" class="btn btn-gold" id="headerCtaBtn">Жобаға қосыл</a>
+
+        <button type="button" class="icon-btn menu-toggle" id="drawerOpenBtn" aria-label="Мәзірді ашу" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" tabindex="-1"></div>
+  <aside class="drawer" id="mobileDrawer" aria-label="Мобильді мәзір" aria-hidden="true">
+    <div class="drawer-head">
+      <strong style="color:var(--navy)">Мәзір</strong>
+      <button type="button" class="icon-btn" id="drawerCloseBtn" aria-label="Мәзірді жабу">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Мобильді навигация">
+      <a href="#/" data-route="/" class="active" aria-current="page">Басты бет</a>
+      <a href="#/joba" data-route="/joba">Жоба</a>
+      <a href="#/talaptar" data-route="/talaptar">Талаптар</a>
+      <a href="#/qabyldau" data-route="/qabyldau">Қабылдау</a>
+      <a href="#/qauymdastyq" data-route="/qauymdastyq">Қауымдастық</a>
+      <a href="#/qor" data-route="/qor">Қор туралы</a>
+      <a href="#/qupiyalylyq" data-route="/qupiyalylyq">Құпиялылық</a>
+    </nav>
+    <a href="#/qosyl" class="btn btn-gold" style="margin-top:auto">Жобаға қосыл</a>
+  </aside>
+
+  <main id="main-content">
+
+    <article class="page-view active" id="page-home" data-route="/">
+      <section class="hero-home">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow stagger-1">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Kemel Bolashaq Foundation · 2018</span>
+            </div>
+            <h1 tabindex="-1" class="page-title-focus stagger-2">
+              Дарынды, талапты жастарды қолдайтын <span style="color:var(--navy-light)">білім экожүйесі</span>
+            </h1>
+            <p class="lead stagger-3" id="homeMissionLead">«Kemel Bolashaq Foundation» (2018) — білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобаларды ұйымдастыратын қоғамдық қор. Қор аясында болашақ мұғалімдерді қолдауға негізделген «Kemel Bolashaq» стипендиялық жобасы жүзеге асырылады.</p>
+            <div class="btn-row stagger-4">
+              <a href="#/qosyl" class="btn btn-gold">
+                <span>Жобаға қосыл</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <a href="#/joba" class="btn btn-outline">Жобамен танысу</a>
+            </div>
+          </div>
+
+          <div class="hero-panel stagger-3" aria-label="Жобаның паспорты">
+            <span class="panel-tag">Қордың негізгі бағыты</span>
+            <h2 class="panel-title">«Kemel Bolashaq» стипендиялық жобасы</h2>
+            <p style="margin:0;color:var(--text-muted);font-size:0.93rem">
+              Болашақ мұғалімдерді қолдауға негізделген стипендиялық жоба. Үш тілді меңгеру, кәсіби біліктілікті арттыру және практикадан өту мүмкіндігі.
+            </p>
+            <div class="panel-meta">
+              <div class="panel-meta-item">
+                <span class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </span>
+                <div>
+                  <strong style="color:var(--navy);display:block">Біліктілік деңгейлері</strong>
+                  <span style="color:var(--text-muted)">Модератор · Сарапшы · Шебер деңгейлерімен байланысты</span>
+                </div>
+              </div>
+              <div class="panel-meta-item">
+                <span class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                </span>
+                <div>
+                  <strong style="color:var(--navy);display:block">Қабылдау мерзімі</strong>
+                  <span style="color:var(--text-muted)">Шілде–тамыз, 20 тамыз 2027 жылға дейін</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal-sec" aria-label="Негізгі көрсеткіштер">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Расталған көрсеткіштер</span>
+            <h2>Сандар мен нақты нәтижелер</h2>
+            <p class="section-sub">Жоба қатысушыларының тілдік және академиялық жетістіктері.</p>
+          </div>
+          <div class="stats-strip" id="homeStatsStrip">
+        <div class="stat-card">
+          <div class="stat-num"><span class="js-counter" data-target="70">70</span></div>
+          <div class="stat-label">Студент қатысады</div>
+        </div>
+      
+        <div class="stat-card">
+          <div class="stat-num"><span class="js-counter" data-target="12">12</span></div>
+          <div class="stat-label">Мұғалімдік мамандық</div>
+        </div>
+      
+        <div class="stat-card">
+          <div class="stat-num"><span class="js-counter" data-target="20">20</span></div>
+          <div class="stat-label">Студентте IELTS бар (5.5–7.0)</div>
+        </div>
+      
+        <div class="stat-card">
+          <div class="stat-num"><span class="js-counter" data-target="4">4</span></div>
+          <div class="stat-label">Студентте TOEFL бар</div>
+        </div>
+      </div>
+        </div>
+      </section>
+
+      <section class="section section-soft reveal-sec">
+        <div class="container split-layout">
+          <div>
+            <span class="section-kicker">Қор миссиясы және Жоба</span>
+            <h2>Болашақ педагогтерді жүйелі дамыту</h2>
+            <p style="color:var(--text-muted);margin:0 0 20px">
+              2018 жылы құрылған <strong>Kemel Bolashaq Foundation</strong> қоғамдық қоры білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобаларды ұйымдастырады.
+            </p>
+            <div class="grid-2" style="gap:14px">
+              <div class="card" style="padding:18px">
+                <h3 style="margin-top:0">Үш тілді меңгеру</h3>
+                <p>Қазақ, орыс және ағылшын тілдерін жетік меңгеруге бағытталған апталық жүйе.</p>
+              </div>
+              <div class="card" style="padding:18px">
+                <h3 style="margin-top:0">Стипендия және турлар</h3>
+                <p>Үздік студенттерге стипендия және Қазақстан ішіндегі академиялық турлар ұсынылады.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="padding:30px">
+            <span class="section-kicker">Қабылдау жолының қысқа сызбасы</span>
+            <h3 style="margin:6px 0 18px;font-size:1.3rem">3 кезеңдік ашық іріктеу</h3>
+            <div class="timeline">
+              <div class="timeline-step" data-step="1">
+                <strong style="color:var(--navy);display:block">Сайтта өтініш қалдыру</strong>
+                <span style="font-size:0.88rem;color:var(--text-muted)">Жобамен танысып, ресми сайтта онлайн өтініш толтыру.</span>
+              </div>
+              <div class="timeline-step" data-step="2">
+                <strong style="color:var(--navy);display:block">Құжат тапсыру</strong>
+                <span style="font-size:0.88rem;color:var(--text-muted)">Қалдырған байланыс бойынша үміткерді құжат тапсыруға шақырамыз.</span>
+              </div>
+              <div class="timeline-step" data-step="3">
+                <strong style="color:var(--navy);display:block">Шешуші сұхбат</strong>
+                <span style="font-size:0.88rem;color:var(--text-muted)">Қабылданғаннан кейін бастапқы деңгей онлайн хаттамада бекітіліп, өсу бақыланады.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal-sec" id="homePhotosSection" style="display:none">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Жоба тынысы</span>
+            <h2>Фотогалерея</h2>
+          </div>
+          <div class="grid-3" id="homePhotosGrid"></div>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="grid-2" style="margin-bottom:44px">
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </span>
+              <h3>Түлектер ортасы</h3>
+              <p>Жоба түлектеріне арналған ай сайынғы іс-шаралар өткізіледі (қатысу міндетті емес). Болашақта түлектер қауымдастығын құру жоспарланған.</p>
+              <a href="#/qauymdastyq" style="display:inline-block;margin-top:14px;font-weight:700;font-size:0.88rem;color:var(--navy-light)">Толығырақ оқу →</a>
+            </div>
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </span>
+              <h3>Демеушілер мен қонақтарға</h3>
+              <p>Жобаны Kaspi қосымшасы арқылы қолдауға болады. Қонақтар бір апта бұрын ескертіп келе алады. Демеушілерге алғыс кеші ұйымдастырылады.</p>
+              <a href="#/qauymdastyq" style="display:inline-block;margin-top:14px;font-weight:700;font-size:0.88rem;color:var(--navy-light)">Қолдау жолдары →</a>
+            </div>
+          </div>
+
+          <div class="cta-ribbon">
+            <div style="max-width:620px">
+              <span class="section-kicker">Қабылдау мерзімі: шілде–тамыз, 20 тамыз 2027 дейін</span>
+              <h2 style="margin:4px 0 8px">«Kemel Bolashaq» стипендиялық жобасына қосылыңыз</h2>
+              <p style="margin:0;color:var(--text-muted)">
+                Анкетаны толтырып, өтініш қалдыра аласыз. Қабылдау кезеңдері бойынша жауапты мамандар байланысқа шығады.
+              </p>
+            </div>
+            <a href="#/qosyl" class="btn btn-gold">Жобаға қосыл</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-joba" data-route="/joba">
+      <section class="page-hero">
+        <div class="container page-hero-split">
+          <div style="max-width:700px">
+            <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Стипендиялық бағдарлама</span></span>
+            <h1 tabindex="-1" class="page-title-focus stagger-2">«Kemel Bolashaq» стипендиялық жобасы</h1>
+            <p class="lead stagger-3" style="margin-bottom:0">
+              Болашақ мұғалімдерді қолдауға негізделген, мұғалім мамандығында оқитын қабілетті студенттерге арналған бағдарлама.
+            </p>
+          </div>
+          <a href="#/qosyl" class="btn btn-gold stagger-4">Жобаға қосыл</a>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Бағдарлама мазмұны</span>
+            <h2>Жоба қатысушыға не береді?</h2>
+          </div>
+          <div class="grid-4">
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </span>
+              <h3>Үш тілді меңгеру</h3>
+              <p>Қазақ, орыс және ағылшын тілдерін жетік меңгеруге бағытталған жүйелі дайындық.</p>
+            </div>
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </span>
+              <h3>Кәсіби біліктілік</h3>
+              <p>Модератор, Сарапшы және Шебер біліктілік деңгейлерімен байланысты жүйелі өсу.</p>
+            </div>
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              </span>
+              <h3>Практика</h3>
+              <p>Мамандық бойынша практикадан өту және мектепте нақты тәжірибе жинақтау.</p>
+            </div>
+            <div class="card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </span>
+              <h3>Стипендия және турлар</h3>
+              <p>Үздіктерге стипендия және Қазақстан ішіндегі академиялық турлар ұсынылады.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft reveal-sec">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Тұрақты кесте</span>
+            <h2>Апталық ырғақ және жүктеме</h2>
+            <p class="section-sub">Апталық міндетті жүктеме барлығы ~4 сағатты құрайды. Ай басы мен соңында тест пен кері байланысқа қосымша 2–5 сағат бөлінеді.</p>
+          </div>
+          <div class="grid-3">
+            <div class="stat-card">
+              <div class="stat-num">2 сағ</div>
+              <div class="stat-label">Ағылшын тілі (апта сайын, міндетті)</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">1 сағ</div>
+              <div class="stat-label">Топтық кітап талқысы (міндетті)</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">1 рет</div>
+              <div class="stat-label">Жеке ментор кездесуі (міндетті)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Біліктілік сатылары</span>
+            <h2>Модератор · Сарапшы · Шебер</h2>
+            <p class="section-sub">Қабылданғаннан кейін студенттің бастапқы деңгейі онлайн хаттамада бекітіліп, өсу барысы бақыланады.</p>
+          </div>
+
+          <div class="tier-tabs-nav" role="tablist" aria-label="Біліктілік деңгейлері" id="tierTabList">
+            <button type="button" class="tier-tab-btn active" role="tab" aria-selected="true" aria-controls="tier-mod" id="tab-mod" onclick="selectTier('mod')">Модератор</button>
+            <button type="button" class="tier-tab-btn" role="tab" aria-selected="false" aria-controls="tier-exp" id="tab-exp" onclick="selectTier('exp')">Сарапшы</button>
+            <button type="button" class="tier-tab-btn" role="tab" aria-selected="false" aria-controls="tier-mas" id="tab-mas" onclick="selectTier('mas')">Шебер</button>
+          </div>
+
+          <div id="tier-mod" class="tier-panel active" role="tabpanel" aria-labelledby="tab-mod">
+            <span class="section-kicker">1-саты</span>
+            <h3 style="font-size:1.45rem;margin:4px 0 10px;color:var(--navy)">Модератор деңгейі</h3>
+            <p style="color:var(--text-muted);margin:0">
+              Қабылданғаннан кейін студенттің бастапқы деңгейі онлайн хаттамада бекітіледі. Апталық міндетті бағдарлама (2 сағат ағылшын тілі, 1 сағат топтық кітап талқысы, 1 жеке ментор кездесуі) арқылы негізгі тілдік және академиялық дағдылар қалыптасады.
+            </p>
+          </div>
+
+          <div id="tier-exp" class="tier-panel" role="tabpanel" aria-labelledby="tab-exp">
+            <span class="section-kicker">2-саты</span>
+            <h3 style="font-size:1.45rem;margin:4px 0 10px;color:var(--navy)">Сарапшы деңгейі</h3>
+            <p style="color:var(--text-muted);margin:0">
+              Қазақ, орыс және ағылшын тілдеріндегі құзыреттілікті арттыру, ай басы мен соңындағы тесттер мен кері байланыс негізінде кәсіби біліктілікті нығайту және мамандық бойынша практикадан өту сатысы.
+            </p>
+          </div>
+
+          <div id="tier-mas" class="tier-panel" role="tabpanel" aria-labelledby="tab-mas">
+            <span class="section-kicker">3-саты</span>
+            <h3 style="font-size:1.45rem;margin:4px 0 10px;color:var(--navy)">Шебер деңгейі</h3>
+            <p style="color:var(--text-muted);margin:0">
+              Үш тілді жетік меңгерген (халықаралық IELTS / TOEFL нәтижелері), практикалық тәжірибесі мен кәсіби біліктілігі жоғары деңгейде қалыптасқан үздік қатысушылар сатысы.
+            </p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-talaptar" data-route="/talaptar">
+      <section class="page-hero">
+        <div class="container page-hero-split">
+          <div style="max-width:700px">
+            <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Үміткерлерге қойылатын шарттар</span></span>
+            <h1 tabindex="-1" class="page-title-focus stagger-2">Талаптар және жобада қалу шарттары</h1>
+            <p class="lead stagger-3" style="margin-bottom:0">
+              Мектеп бітірушілер мен студенттерге арналған академиялық шектер және сәйкестік калькуляторы.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="grid-3" style="margin-bottom:48px">
+            <div class="card">
+              <div class="stat-num" style="font-size:1.85rem;color:var(--navy-light)">ҰБТ ≥ 80</div>
+              <h3>Мектеп бітірушіге (Абитуриент)</h3>
+              <p>Мектеп бітіруші үшін ҰБТ кемінде 80 балл. GPA 3.0 талабы алғаш келген абитуриентке 1-семестрден кейін қойылады.</p>
+            </div>
+            <div class="card">
+              <div class="stat-num" style="font-size:1.85rem;color:var(--navy-light)">GPA ≥ 3.0</div>
+              <h3>Студентке</h3>
+              <p>Жоғары оқу орнындағы ағымдағы GPA көрсеткіші кемінде 3.0 болуы тиіс.</p>
+            </div>
+            <div class="card">
+              <div class="stat-num" style="font-size:1.85rem;color:var(--gold)">Басымдық</div>
+              <h3>Мамандықтар</h3>
+              <p>Жаратылыстану мамандықтарына басымдық беріледі, бірақ өзін үздік санайтын кез келген үміткер өтініш бере алады.</p>
+            </div>
+          </div>
+
+          <div class="calc-box">
+            <span class="section-kicker">Интерактивті тексеру</span>
+            <h2 style="font-size:1.5rem;margin-bottom:6px">Сәйкестік калькуляторы (ҰБТ / GPA)</h2>
+            <p style="margin:0 0 20px;color:var(--text-muted);font-size:0.93rem">
+              Мәртебеңізді таңдап, балыңызды енгізіңіз:
+            </p>
+            <div class="form-grid" style="align-items:end">
+              <div class="field">
+                <label for="calcRole">Сіз кімсіз?</label>
+                <select id="calcRole" class="select" onchange="updateCalcUI()">
+                  <option value="abit">Абитуриент (Мектеп бітіруші)</option>
+                  <option value="stud">Студент</option>
+                </select>
+              </div>
+              <div class="field">
+                <label id="calcScoreLabel" for="calcScore">ҰБТ балыңыз (0–140)</label>
+                <input type="number" id="calcScore" class="input" step="0.1" min="0" max="140" placeholder="Мысалы: 92">
+              </div>
+              <div>
+                <button type="button" class="btn btn-navy" style="width:100%" onclick="runEligibilityCalc()">Тексеру</button>
+              </div>
+            </div>
+            <div id="calcOutput" class="alert-box" style="display:none" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft reveal-sec">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Тәртіп және жауапкершілік</span>
+            <h2>Жобадан шығарылу себептері</h2>
+            <p class="section-sub">Келесі жағдайлар қатысушының жобадан шығарылуына себеп болады:</p>
+          </div>
+          <div class="grid-4">
+            <div class="card">
+              <h3>Алдау және көшіру</h3>
+              <p>Сынақтар мен тапсырмалар кезінде алдау және көшіру әрекеттеріне жол беру.</p>
+            </div>
+            <div class="card">
+              <h3>Тым төмен нәтиже</h3>
+              <p>Оқу мен бағдарлама барысында тым төмен нәтиже көрсету.</p>
+            </div>
+            <div class="card">
+              <h3>Сабақтан қалу</h3>
+              <p>Міндетті ағылшын тілі сабағынан дәлелсіз 3 рет қалу.</p>
+            </div>
+            <div class="card">
+              <h3>Төмен белсенділік</h3>
+              <p>Әлеуметтік іс-шараларға қатысу көрсеткішінің 40%-дан төмен болуы.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-qabyldau" data-route="/qabyldau">
+      <section class="page-hero">
+        <div class="container page-hero-split">
+          <div style="max-width:700px">
+            <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Іріктеу тәртібі</span></span>
+            <h1 tabindex="-1" class="page-title-focus stagger-2">Қабылдау кезеңдері мен мерзімі</h1>
+            <p class="lead stagger-3" style="margin-bottom:0">
+              Қабылдау шілде–тамыз айларында, 20 тамыз 2027 жылға дейін жүргізіледі.
+            </p>
+          </div>
+          <a href="#/qosyl" class="btn btn-gold stagger-4">Жобаға қосыл</a>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="grid-3">
+            <div class="card">
+              <div class="stat-num" style="color:var(--gold)">01</div>
+              <h3>1-кезең: Сайтта өтініш</h3>
+              <p>Үміткер жоба талаптарымен танысып, ресми сайттағы онлайн анкета арқылы өтініш қалдырады (құжат жүктелмейді).</p>
+            </div>
+            <div class="card">
+              <div class="stat-num" style="color:var(--gold)">02</div>
+              <h3>2-кезең: Құжат тапсыру</h3>
+              <p>Сайтта қалдырылған байланыс нөмірі бойынша үміткерге хабарласып, құжат тапсыру кезеңіне шақырамыз.</p>
+            </div>
+            <div class="card">
+              <div class="stat-num" style="color:var(--gold)">03</div>
+              <h3>3-кезең: Шешуші сұхбат</h3>
+              <p>Іріктелген үміткерлермен жеке сұхбат өткізіледі. Қабылданғаннан кейін бастапқы деңгей онлайн хаттамада бекітіліп, өсу бақыланады.</p>
+            </div>
+          </div>
+
+          <div id="faqSectionWrap" style="margin-top:56px;display:none">
+            <div class="section-head">
+              <span class="section-kicker">Сұрақ-жауап</span>
+              <h2>Жиі қойылатын сұрақтар</h2>
+            </div>
+            <div id="faqAccordionList" style="display:grid;gap:14px;max-width:820px"></div>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-qauymdastyq" data-route="/qauymdastyq">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Орта және серіктестік</span></span>
+          <h1 tabindex="-1" class="page-title-focus stagger-2">Түлектер мен демеушілер қауымдастығы</h1>
+          <p class="lead stagger-3" style="margin-bottom:0">
+            Жоба аясында бітіруші түлектермен байланыс орнатылып, меценаттар мен қонақтар үшін ашық диалог алаңы жұмыс істейді.
+          </p>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container grid-2">
+          <div class="card" style="padding:32px">
+            <span class="section-kicker">Бітірушілерге</span>
+            <h2 style="font-size:1.6rem;margin-top:4px">Түлектер бағыты</h2>
+            <p style="margin-top:12px">
+              Жоба түлектері үшін ай сайынғы іс-шаралар ұйымдастырылады (қатысу міндетті емес). Болашақта түлектер қауымдастығын құру жоспарда бар.
+            </p>
+          </div>
+
+          <div class="card" style="padding:32px">
+            <span class="section-kicker">Қолдау және серіктестік</span>
+            <h2 style="font-size:1.6rem;margin-top:4px">Демеушілер мен қонақтарға</h2>
+            <ul style="margin:12px 0 0;padding-left:18px;color:var(--text-muted);display:grid;gap:10px">
+              <li><strong>Kaspi қосымшасы:</strong> Кез келген азамат жобаға Kaspi қосымшасы арқылы ресми қолдау көрсете алады.</li>
+              <li><strong>Қонақ болып келу:</strong> Ниет білдіруші қонақтар бір апта бұрын алдын ала ескертіп, жоба орталығына келе алады.</li>
+              <li><strong>Алғыс кеші және құпиялылық:</strong> Демеушілерге арнайы алғыс кеші ұйымдастырылады. Демеушілер өз атын жария етпеуді таңдай алады.</li>
+            </ul>
+            <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:0.9rem">
+              Байланыс поштасы: <a href="mailto:kemelbolashaq18@gmail.com" style="font-weight:700;color:var(--navy-light);text-decoration:underline">kemelbolashaq18@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-qor" data-route="/qor">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Ресми мәліметтер</span></span>
+          <h1 tabindex="-1" class="page-title-focus stagger-2">«Kemel Bolashaq Foundation» қоғамдық қоры</h1>
+          <p class="lead stagger-3" style="margin-bottom:0">
+            2018 жылы құрылған қоғамдық қор. Білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобаларды ұйымдастырады.
+          </p>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container grid-3">
+          <div class="card">
+            <span class="section-kicker">Ұйым атауы және жылы</span>
+            <h3>Kemel Bolashaq Foundation</h3>
+            <p>Ұйымдық-құқықтық нысаны: Қоғамдық қор. Құрылған жылы: 2018 жыл.</p>
+          </div>
+          <div class="card">
+            <span class="section-kicker">Басшылық</span>
+            <h3>Келешов Асхат Полатович</h3>
+            <p>Қоғамдық қор басшысы.</p>
+          </div>
+          <div class="card">
+            <span class="section-kicker">Мекенжай және пошта</span>
+            <h3>Шымкент қаласы</h3>
+            <p>Түркістан көшесі 67/3.<br>Пошта: <a href="mailto:kemelbolashaq18@gmail.com" style="color:var(--navy-light);font-weight:600;text-decoration:underline">kemelbolashaq18@gmail.com</a></p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-qosyl" data-route="/qosyl">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span id="intakeStatusBadge">Қабылдау ашық · 20 тамыз 2027 дейін</span></span>
+          <h1 tabindex="-1" class="page-title-focus stagger-2" id="intakePageHeading">«Kemel Bolashaq» стипендиялық жобасына тіркелу</h1>
+          <p class="lead stagger-3" style="margin-bottom:0" id="intakePageSub">Өтініштерді қабылдау ашық (20 тамыз 2027 жылға дейін). Барлық қадамдарды мұқият толтырып, өтінішті жіберіңіз.</p>
+        </div>
+      </section>
+
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="stepper-wrap" id="stepperContainer">
+            <div class="progress-header">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:0.86rem;font-weight:700;color:var(--navy)">
+                <span id="stepTitleLabel">1-қадам: Мәртебе және жеке деректер</span>
+                <span id="stepCountLabel">1 / 4</span>
+              </div>
+              <div class="progress-steps" aria-hidden="true">
+                <div class="progress-pill current" id="prog-1"></div>
+                <div class="progress-pill" id="prog-2"></div>
+                <div class="progress-pill" id="prog-3"></div>
+                <div class="progress-pill" id="prog-4"></div>
+              </div>
+            </div>
+
+            <form id="qosylForm" novalidate="">
+              <div class="sr-only" aria-hidden="true">
+                <label for="hpWebsite">Бұл өрісті толтырмаңыз</label>
+                <input type="text" id="hpWebsite" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="step-pane active" id="step-1" data-step="1">
+                <div class="field" style="margin-bottom:18px">
+                  <label id="applicantTypeLbl">1. Сіз кімсіз? *</label>
+                  <div class="radio-cards" role="radiogroup" aria-labelledby="applicantTypeLbl">
+                    <label class="radio-card selected" id="cardRoleAbit">
+                      <input type="radio" name="role" value="Абитуриент" checked="" onchange="syncRoleSelection()">
+                      <span>Абитуриент (Мектеп бітіруші)</span>
+                    </label>
+                    <label class="radio-card" id="cardRoleStud">
+                      <input type="radio" name="role" value="Студент" onchange="syncRoleSelection()">
+                      <span>Студент</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-grid" style="margin-bottom:16px">
+                  <div class="field">
+                    <label for="fFullName">2. Аты-жөніңіз (толық) *</label>
+                    <input type="text" id="fFullName" class="input" placeholder="Мысалы: Серік Шапағат Алмасқызы" autocomplete="name">
+                    <span class="field-error" id="err-fFullName"></span>
+                  </div>
+                  <div class="field">
+                    <label for="fPhone">3. Байланыс телефоны (+7) *</label>
+                    <input type="tel" id="fPhone" class="input" inputmode="tel" placeholder="+7 (700) 000-00-00" autocomplete="tel">
+                    <span class="field-error" id="err-fPhone"></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="fAddress">4. Тұрғылықты мекенжайыңыз (қала/ауыл, аудан, көше, үй) *</label>
+                  <input type="text" id="fAddress" class="input" placeholder="Мысалы: Шымкент қ., Еңбекші ауданы, Түркістан к-сі, 15 үй">
+                  <span class="field-error" id="err-fAddress"></span>
+                </div>
+              </div>
+
+              <div class="step-pane" id="step-2" data-step="2">
+                <div class="form-grid" style="margin-bottom:16px">
+                  <div class="field">
+                    <label for="fCitySelect">5. Оқу орнының қаласы *</label>
+                    <select id="fCitySelect" class="select" onchange="toggleCustomCity()">
+                      <option value="Шымкент" selected="">Шымкент</option>
+                      <option value="Басқа қала">Басқа қала</option>
+                    </select>
+                  </div>
+                  <div class="field" id="customCityWrap" style="display:none">
+                    <label for="fCustomCity">Қала атауын жазыңыз *</label>
+                    <input type="text" id="fCustomCity" class="input" placeholder="Мысалы: Түркістан">
+                    <span class="field-error" id="err-fCustomCity"></span>
+                  </div>
+                </div>
+
+                <div class="form-grid" style="margin-bottom:16px">
+                  <div class="field">
+                    <label for="fInstitution" id="lblInstitution">6. Түскісі келетін немесе түскен оқу орны *</label>
+                    <input type="text" id="fInstitution" class="input" placeholder="Университет атауы">
+                    <span class="field-error" id="err-fInstitution"></span>
+                  </div>
+                  <div class="field">
+                    <label for="fSpecialty">7. Мамандық *</label>
+                    <input type="text" id="fSpecialty" class="input" placeholder="Мысалы: Математика мұғалімі">
+                    <span class="field-error" id="err-fSpecialty"></span>
+                  </div>
+                </div>
+
+                <div id="abitAcademicFields" style="display: block;">
+                  <div class="field">
+                    <label for="fUnt">8. ҰБТ балыңыз (0–140) *</label>
+                    <input type="number" id="fUnt" class="input" min="0" max="140" step="1" placeholder="Мысалы: 95" oninput="checkSoftAcademicWarning()">
+                    <span class="field-hint">Курс автоматты түрде 1-курс ретінде тіркеледі.</span>
+                    <span class="field-error" id="err-fUnt"></span>
+                  </div>
+                </div>
+
+                <div id="studAcademicFields" style="display:none">
+                  <div class="form-grid">
+                    <div class="field">
+                      <label for="fCourse">8.1. Курсыңыз *</label>
+                      <select id="fCourse" class="select"><option value="">Курсты таңдаңыз</option><option value="1">1-курс</option><option value="2">2-курс</option><option value="3">3-курс</option></select>
+                      <span class="field-error" id="err-fCourse"></span>
+                    </div>
+                    <div class="field">
+                      <label for="fGpa">8.2. Ағымдағы GPA балыңыз (0.0–4.0) *</label>
+                      <input type="number" id="fGpa" class="input" min="0" max="4" step="0.01" placeholder="Мысалы: 3.35" oninput="checkSoftAcademicWarning()">
+                      <span class="field-error" id="err-fGpa"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="softAcademicWarn" class="alert-box alert-warn" style="display:none" role="status"></div>
+              </div>
+
+              <div class="step-pane" id="step-3" data-step="3">
+                <div class="field" style="margin-bottom:20px">
+                  <label id="ageCheckLbl">9. 18 жасқа толдыңыз ба? *</label>
+                  <div class="radio-cards" role="radiogroup" aria-labelledby="ageCheckLbl">
+                    <label class="radio-card selected" id="cardAgeYes">
+                      <input type="radio" name="isAdult" value="Иә" checked="" onchange="syncAgeSelection()">
+                      <span>Иә, 18 жасқа толдым</span>
+                    </label>
+                    <label class="radio-card" id="cardAgeNo">
+                      <input type="radio" name="isAdult" value="Жоқ" onchange="syncAgeSelection()">
+                      <span>Жоқ, 18 жасқа толмадым</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div id="parentFieldsWrap" style="display:none;padding:20px;border-radius:14px;background:var(--bg-soft);border:1px solid var(--border);margin-bottom:20px">
+                  <div class="form-grid" style="margin-bottom:14px">
+                    <div class="field">
+                      <label for="fParentName">Ата-анаңыздың (заңды өкілдің) аты-жөні *</label>
+                      <input type="text" id="fParentName" class="input" placeholder="Толық аты-жөні">
+                      <span class="field-error" id="err-fParentName"></span>
+                    </div>
+                    <div class="field">
+                      <label for="fParentPhone">Ата-анаңыздың телефоны (+7) *</label>
+                      <input type="tel" id="fParentPhone" class="input" inputmode="tel" placeholder="+7 (700) 000-00-00">
+                      <span class="field-error" id="err-fParentPhone"></span>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:600">
+                      <input type="checkbox" id="fParentConsent" style="width:18px;height:18px;margin-top:3px">
+                      <span>Ата-анам (заңды өкілім) жоба іріктеуіне қатысуыма және деректерді өңдеуге келісім береді *</span>
+                    </label>
+                    <span class="field-error" id="err-fParentConsent"></span>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-bottom:12px">
+                  <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:600">
+                    <input type="checkbox" id="fPrivacyConsent" style="width:18px;height:18px;margin-top:3px">
+                    <span>
+                      Мен <button type="button" id="openPrivacyDialogBtn" style="background:none;border:none;padding:0;color:var(--navy-light);text-decoration:underline;font-weight:700;cursor:pointer">жеке деректерді өңдеу шарттарымен</button> таныстым және келісемін *
+                    </span>
+                  </label>
+                  <span class="field-error" id="err-fPrivacyConsent"></span>
+                </div>
+
+                <div class="field">
+                  <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:600">
+                    <input type="checkbox" id="fTruthConsent" style="width:18px;height:18px;margin-top:3px">
+                    <span>Енгізілген барлық ақпараттың дұрыстығын растаймын *</span>
+                  </label>
+                  <span class="field-error" id="err-fTruthConsent"></span>
+                </div>
+              </div>
+
+              <div class="step-pane" id="step-4" data-step="4">
+                <h3 style="margin:0 0 6px;color:var(--navy)">Енгізілген деректерді тексеріңіз</h3>
+                <p style="margin:0 0 12px;font-size:0.9rem;color:var(--text-muted)">
+                  Барлық мәлімет дұрыс болса, төмендегі батырма арқылы растаңыз. Құжаттар іріктеудің 2-кезеңінде бөлек сұралады.
+                </p>
+                <table class="review-table" id="reviewSummaryTable" aria-label="Енгізілген деректер кестесі"></table>
+                <div id="endpointModeNotice" class="alert-box alert-warn" style="display:none"></div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px;padding-top:20px;border-top:1px solid var(--border)">
+                <button type="button" class="btn btn-outline" id="stepPrevBtn" onclick="prevStep()" style="visibility:hidden">← Артқа</button>
+                <button type="button" class="btn btn-navy" id="stepNextBtn" onclick="nextStep()">Келесі →</button>
+                <button type="submit" class="btn btn-gold" id="stepSubmitBtn" style="display:none">Өтінішті жіберу</button>
+              </div>
+            </form>
+
+            <div id="submissionResultView" style="display:none;text-align:center;padding:18px 0" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-qupiyalylyq" data-route="/qupiyalylyq">
+      <!-- ЗАҢГЕРМЕН ТЕКСЕРУ КЕРЕК -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow stagger-1"><span class="eyebrow-dot"></span><span>Дербес деректерді қорғау</span></span>
+          <h1 tabindex="-1" class="page-title-focus stagger-2">Құпиялылық саясаты</h1>
+          <p class="lead stagger-3" style="margin-bottom:0">
+            «Kemel Bolashaq Foundation» қоғамдық қорының үміткерлердің жеке деректерін жинау және өңдеу тәртібі.
+          </p>
+        </div>
+      </section>
+      <section class="section reveal-sec">
+        <div class="container">
+          <div class="card" style="max-width:840px;padding:34px">
+            <h3>1. Жиналатын жеке деректер тізімі</h3>
+            <p style="margin-bottom:18px">
+              Өтінім беру барысында үміткерден келесі деректер жиналады: толық аты-жөні, байланыс телефоны, тұрғылықты мекенжайы, оқу орны мен мамандығы, курсы және балл деректері (ҰБТ немесе GPA), сондай-ақ 18 жасқа толмаған үміткерлер үшін ата-анасының (заңды өкілінің) аты-жөні мен байланыс телефоны.
+            </p>
+            <h3>2. Деректерді жинау мақсаты</h3>
+            <p style="margin-bottom:18px">
+              Деректер тек стипендиялық жобаға бастапқы іріктеу жүргізу және үміткермен кері байланыс орнату мақсатында қолданылады.
+            </p>
+            <h3>3. Деректерге қолжетімділік</h3>
+            <p style="margin-bottom:18px">
+              Үміткерлердің анкеталық деректерін тек «Kemel Bolashaq Foundation» қоғамдық қорының жауапты қызметкерлері көреді.
+            </p>
+            <h3>4. Деректерді сақтау мерзімі</h3>
+            <p style="margin-bottom:18px">
+              Сақтау мерзімі: жақын арада жарияланады.
+            </p>
+            <h3>5. Деректерді жоюды сұрау</h3>
+            <p>
+              Өз деректеріңізді базадан өзгертуді немесе толық жоюды сұрау үшін ресми электронды поштаға жаза аласыз:
+              <a href="mailto:kemelbolashaq18@gmail.com" style="color:var(--navy-light);font-weight:700;text-decoration:underline">kemelbolashaq18@gmail.com</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="page-view" id="page-404" data-route="/404">
+      <section class="section">
+        <div class="container" style="text-align:center;max-width:560px">
+          <div class="stat-num" style="font-size:4rem;color:var(--gold)">404</div>
+          <h1 tabindex="-1" class="page-title-focus" style="font-size:2rem;margin-top:8px">Бет табылмады</h1>
+          <p style="color:var(--text-muted);margin-bottom:24px">Сіз іздеген мекенжай бойынша бет жоқ немесе сілтеме қате жазылған.</p>
+          <a href="#/" class="btn btn-navy">Басты бетке оралу</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <dialog class="policy-dialog" id="privacyDialog" aria-labelledby="privacyDialogTitle">
+    <!-- ЗАҢГЕРМЕН ТЕКСЕРУ КЕРЕК -->
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px">
+      <h2 id="privacyDialogTitle" style="font-size:1.3rem;margin:0;color:var(--navy)">Жеке деректерді өңдеу туралы қысқаша ақпарат</h2>
+      <button type="button" class="icon-btn" id="closePrivacyDialogBtn" aria-label="Терезені жабу">✕</button>
+    </div>
+    <div style="font-size:0.92rem;color:var(--text-muted);display:grid;gap:10px">
+      <p style="margin:0"><strong>Жиналатын деректер:</strong> аты-жөні, телефон, мекенжай, оқу және балл деректері (18-ден төмендерде ата-ана байланысы).</p>
+      <p style="margin:0"><strong>Мақсаты:</strong> Жобаға іріктеу және үміткермен байланысу.</p>
+      <p style="margin:0"><strong>Кім көреді:</strong> тек «Kemel Bolashaq Foundation» қызметкерлері.</p>
+      <p style="margin:0"><strong>Сақтау мерзімі:</strong> жақын арада жарияланады.</p>
+      <p style="margin:0"><strong>Жоюды сұрау:</strong> <a href="mailto:kemelbolashaq18@gmail.com" style="color:var(--navy-light);text-decoration:underline">kemelbolashaq18@gmail.com</a></p>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding-top:16px;border-top:1px solid var(--border);flex-wrap:wrap;gap:10px">
+      <a href="#/qupiyalylyq" onclick="closePrivacyDialog()" style="font-size:0.88rem;font-weight:700;color:var(--navy-light);text-decoration:underline">Толық мәтінді оқу (#/qupiyalylyq)</a>
+      <button type="button" class="btn btn-navy" onclick="closePrivacyDialog()">Түсінікті</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="KBF%20(1).png" alt="Kemel Bolashaq Foundation" style="height:38px;width:auto;margin-bottom:12px" onerror="this.style.display='none'">
+          <div style="font-weight:800;color:var(--navy);font-size:1.05rem;margin-bottom:8px">«Kemel Bolashaq Foundation» қоғамдық қоры</div>
+          <p style="margin:0;font-size:0.88rem;color:var(--text-subtle);max-width:360px">
+            2018 жылы құрылған қоғамдық қор. Білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобаларды ұйымдастырады.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Бөлімдер</h3>
+          <ul class="footer-links">
+            <li><a href="#/">Басты бет</a></li>
+            <li><a href="#/joba">Жоба туралы</a></li>
+            <li><a href="#/talaptar">Талаптар мен калькулятор</a></li>
+            <li><a href="#/qabyldau">Қабылдау кезеңдері</a></li>
+            <li><a href="#/qauymdastyq">Қауымдастық</a></li>
+            <li><a href="#/qor">Қор туралы</a></li>
+            <li><a href="#/qupiyalylyq">Құпиялылық саясаты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Ресми байланыс</h3>
+          <ul class="footer-links">
+            <li>Шымкент қ., Түркістан көшесі 67/3</li>
+            <li>Басшы: Келешов Асхат Полатович</li>
+            <li><a href="mailto:kemelbolashaq18@gmail.com" style="color:var(--navy-light);text-decoration:underline">kemelbolashaq18@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2018–2026 «Kemel Bolashaq Foundation» қоғамдық қоры.</span>
+        <a href="#/qupiyalylyq" style="color:var(--text-subtle);text-decoration:underline">Құпиялылық</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const CONFIG = {
+      DEFAULT_LANG: 'kk',
+      FORM_ENDPOINT: 'https://script.google.com/macros/s/AKfycbz5szInrK_VaRrr4T36IrKPSzY4b5rNdCbSg6CQvT7AIpDnTs-n3zFhuradVbpq7ZDa/exec',
+      INTAKE: {
+        open: true,
+        deadline: '2027-08-20'
+      },
+      ELIGIBLE_COURSES: [1, 2, 3],
+      THRESHOLDS: {
+        untMin: 80,
+        gpaMin: 3.0
+      },
+      PHOTOS: [],
+      FAQ: []
+    };
+
+    const i18n = {
+      kk: {
+        foundationMission: '«Kemel Bolashaq Foundation» (2018) — білім саласында дарынды, талапты жастарға қолдау көрсететін стипендиялық жобаларды ұйымдастыратын қоғамдық қор. Қор аясында болашақ мұғалімдерді қолдауға негізделген «Kemel Bolashaq» стипендиялық жобасы жүзеге асырылады.',
+        stats: [
+          { value: 70, suffix: '', label: 'Студент қатысады' },
+          { value: 12, suffix: '', label: 'Мұғалімдік мамандық' },
+          { value: 20, suffix: '', label: 'Студентте IELTS бар (5.5–7.0)' },
+          { value: 4, suffix: '', label: 'Студентте TOEFL бар' }
+        ],
+        routes: {
+          '/': {
+            title: 'Kemel Bolashaq Foundation — Басты бет | Стипендиялық жоба',
+            desc: '«Kemel Bolashaq Foundation» қоғамдық қорының мақсаттары мен болашақ мұғалімдерді қолдауға негізделген «Kemel Bolashaq» стипендиялық жобасы.'
+          },
+          '/joba': {
+            title: '«Kemel Bolashaq» стипендиялық жобасы — Бағдарлама | KBF',
+            desc: 'Үш тілді меңгеру, Модератор, Сарапшы, Шебер деңгейлері, апталық жүктеме және практика.'
+          },
+          '/talaptar': {
+            title: 'Талаптар және Сәйкестік калькуляторы | KBF жобасы',
+            desc: 'Мектеп бітірушілерге ҰБТ ≥ 80, студенттерге GPA ≥ 3.0 талаптары және жобада қалу шарттары.'
+          },
+          '/qabyldau': {
+            title: 'Қабылдау кезеңдері мен мерзімі | KBF жобасы',
+            desc: '3 кезеңдік қабылдау тәртібі: сайтта өтініш, құжат тапсыру және сұхбат. Мерзімі: шілде–тамыз 2027.'
+          },
+          '/qauymdastyq': {
+            title: 'Қауымдастық — Түлектер мен Демеушілерге | KBF',
+            desc: 'Түлектерге арналған айлық іс-шаралар және демеушілер үшін қолдау жолдары.'
+          },
+          '/qor': {
+            title: 'Қор туралы — «Kemel Bolashaq Foundation» қоғамдық қоры (2018)',
+            desc: '«Kemel Bolashaq Foundation» қоғамдық қорының ресми мекенжайы, басшылығы және миссиясы.'
+          },
+          '/qosyl': {
+            title: 'Жобаға қосыл — Онлайн тіркелу анкетасы | KBF',
+            desc: '«Kemel Bolashaq» стипендиялық жобасына өтініш қалдыру немесе алдын ала тіркелу парағы.'
+          },
+          '/qupiyalylyq': {
+            title: 'Құпиялылық саясаты | «Kemel Bolashaq Foundation»',
+            desc: 'Үміткерлердің жеке деректерін жинау, сақтау және өңдеу шарттары.'
+          },
+          '/404': {
+            title: 'Бет табылмады | «Kemel Bolashaq Foundation»',
+            desc: 'Сұралған бет табылмады.'
+          }
+        }
+      }
+    };
+
+    const t = i18n[CONFIG.DEFAULT_LANG];
+    let currentStep = 1;
+    let formOpenedTimestamp = Date.now();
+    let lastFocusedElement = null;
+
+    function escapeHTML(str) {
+      const div = document.createElement('div');
+      div.textContent = str == null ? '' : String(str).trim();
+      return div.innerHTML;
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem('kbf_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      applyTheme(saved ? saved : (prefersDark ? 'dark' : 'light'));
+    }
+
+    function applyTheme(theme) {
+      const iconSun = document.getElementById('iconSun');
+      const iconMoon = document.getElementById('iconMoon');
+      if (theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        if (iconSun) iconSun.style.display = 'block';
+        if (iconMoon) iconMoon.style.display = 'none';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        if (iconSun) iconSun.style.display = 'none';
+        if (iconMoon) iconMoon.style.display = 'block';
+      }
+    }
+
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const next = isDark ? 'light' : 'dark';
+      localStorage.setItem('kbf_theme', next);
+      applyTheme(next);
+    });
+
+    function handleRouteChange() {
+      const raw = window.location.hash || '#/';
+      const path = raw.replace(/^#/, '') || '/';
+      const safePath = path.startsWith('/') ? path : '/' + path;
+
+      const pages = document.querySelectorAll('.page-view');
+      let matchedPage = null;
+
+      pages.forEach(p => {
+        p.classList.remove('active');
+        if (p.getAttribute('data-route') === safePath) matchedPage = p;
+      });
+
+      const activeRouteKey = matchedPage ? safePath : '/404';
+      const targetEl = matchedPage || document.getElementById('page-404');
+
+      void targetEl.offsetWidth;
+      targetEl.classList.add('active');
+
+      document.querySelectorAll('[data-route]').forEach(link => {
+        if (link.tagName === 'A') {
+          const isMatch = link.getAttribute('data-route') === activeRouteKey;
+          link.classList.toggle('active', isMatch);
+          if (isMatch) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        }
+      });
+
+      const meta = t.routes[activeRouteKey] || t.routes['/404'];
+      document.title = meta.title;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', meta.desc);
+
+      closeDrawer();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      if (activeRouteKey === '/') animateHomeCounters();
+      if (activeRouteKey === '/qosyl') formOpenedTimestamp = Date.now();
+    }
+
+    window.addEventListener('hashchange', handleRouteChange);
+
+    const drawer = document.getElementById('mobileDrawer');
+    const backdrop = document.getElementById('drawerBackdrop');
+    const drawerOpenBtn = document.getElementById('drawerOpenBtn');
+
+    function openDrawer() {
+      drawer.classList.add('open');
+      backdrop.classList.add('open');
+      drawer.setAttribute('aria-hidden', 'false');
+      drawerOpenBtn.setAttribute('aria-expanded', 'true');
+    }
+
+    function closeDrawer() {
+      drawer.classList.remove('open');
+      backdrop.classList.remove('open');
+      drawer.setAttribute('aria-hidden', 'true');
+      drawerOpenBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    drawerOpenBtn.addEventListener('click', openDrawer);
+    document.getElementById('drawerCloseBtn').addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+    });
+
+    function loadHomePhotos() {
+      if (window.__kbfPhotosLoaded) return;
+      window.__kbfPhotosLoaded = true;
+      const sec = document.getElementById('homePhotosSection');
+      const grid = document.getElementById('homePhotosGrid');
+      const exts = ['jpg', 'jpeg', 'png', 'webp'];
+      const tryLoad = src => new Promise(res => { const im = new Image(); im.onload = () => res(true); im.onerror = () => res(false); im.src = src; });
+      (async () => {
+        for (let n = 1; n <= 60; n++) {
+          let found = null;
+          for (const e of exts) { const src = 'photos/' + n + '.' + e; if (await tryLoad(src)) { found = src; break; } }
+          if (!found) break;
+          sec.style.display = 'block';
+          const fig = document.createElement('figure');
+          fig.className = 'card';
+          fig.style.cssText = 'margin:0;padding:12px';
+          const img = document.createElement('img');
+          img.src = found; img.alt = 'Жоба суреті ' + n; img.loading = 'lazy';
+          img.style.cssText = 'border-radius:12px;width:100%;height:220px;object-fit:cover';
+          fig.appendChild(img);
+          grid.appendChild(fig);
+        }
+      })();
+    }
+
+    function initDynamicContent() {
+      document.getElementById('homeMissionLead').textContent = t.foundationMission;
+
+      document.getElementById('homeStatsStrip').innerHTML = t.stats.map(s => `
+        <div class="stat-card">
+          <div class="stat-num"><span class="js-counter" data-target="${s.value}">0</span>${s.suffix}</div>
+          <div class="stat-label">${escapeHTML(s.label)}</div>
+        </div>
+      `).join('');
+
+      if (!(Array.isArray(CONFIG.PHOTOS) && CONFIG.PHOTOS.length > 0)) loadHomePhotos();
+      if (Array.isArray(CONFIG.PHOTOS) && CONFIG.PHOTOS.length > 0) {
+        const photoSec = document.getElementById('homePhotosSection');
+        const photoGrid = document.getElementById('homePhotosGrid');
+        photoSec.style.display = 'block';
+        photoGrid.innerHTML = CONFIG.PHOTOS.map(ph => `
+          <figure class="card" style="margin:0;padding:12px">
+            <img src="${escapeHTML(ph.src)}" alt="${escapeHTML(ph.alt || 'Жоба суреті')}" style="border-radius:12px;width:100%;height:220px;object-fit:cover">
+            ${ph.caption ? `<figcaption style="padding:10px 6px 2px;font-size:0.85rem;color:var(--text-muted)">${escapeHTML(ph.caption)}</figcaption>` : ''}
+          </figure>
+        `).join('');
+      }
+
+      if (Array.isArray(CONFIG.FAQ) && CONFIG.FAQ.length > 0) {
+        const faqWrap = document.getElementById('faqSectionWrap');
+        const faqList = document.getElementById('faqAccordionList');
+        faqWrap.style.display = 'block';
+        faqList.innerHTML = CONFIG.FAQ.map((item, idx) => `
+          <details class="faq-box"${idx === 0 ? ' open' : ''}>
+            <summary>
+              <span>${escapeHTML(item.q)}</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <p>${escapeHTML(item.a)}</p>
+          </details>
+        `).join('');
+      }
+
+      document.getElementById('fCourse').innerHTML = '<option value="">Курсты таңдаңыз</option>' +
+        CONFIG.ELIGIBLE_COURSES.map(c => `<option value="${c}">${c}-курс</option>`).join('');
+
+      const submitBtn = document.getElementById('stepSubmitBtn');
+      const badge = document.getElementById('intakeStatusBadge');
+      const sub = document.getElementById('intakePageSub');
+      if (CONFIG.INTAKE.open) {
+        badge.textContent = 'Қабылдау ашық · 20 тамыз 2027 дейін';
+        sub.textContent = 'Өтініштерді қабылдау ашық (20 тамыз 2027 жылға дейін). Барлық қадамдарды мұқият толтырып, өтінішті жіберіңіз.';
+        submitBtn.textContent = 'Өтінішті жіберу';
+      } else {
+        badge.textContent = 'Алдын ала тіркелу режимі (Қазір қабылдау жабық)';
+        sub.textContent = 'Келесі қабылдау шілде–тамыз айларында (20 тамыз 2027 жылға дейін) өтеді. Қазір алдын ала тіркеле аласыз.';
+        submitBtn.textContent = 'Алдын ала тіркелу';
+      }
+    }
+
+    function animateHomeCounters() {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('.js-counter').forEach(el => {
+        const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+        if (reduced) {
+          el.textContent = target;
+          return;
+        }
+        let cur = 0;
+        const step = Math.max(1, Math.ceil(target / 28));
+        const timer = setInterval(() => {
+          cur += step;
+          if (cur >= target) {
+            el.textContent = target;
+            clearInterval(timer);
+          } else {
+            el.textContent = cur;
+          }
+        }, 28);
+      });
+    }
+
+    const tierKeys = ['mod', 'exp', 'mas'];
+    function selectTier(key) {
+      tierKeys.forEach(k => {
+        const btn = document.getElementById('tab-' + k);
+        const panel = document.getElementById('tier-' + k);
+        const active = k === key;
+        if (btn) {
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+        if (panel) {
+          panel.classList.toggle('active', active);
+        }
+      });
+    }
+
+    document.getElementById('tierTabList')?.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const currentIdx = tierKeys.findIndex(k => document.getElementById('tab-' + k).classList.contains('active'));
+      if (currentIdx === -1) return;
+      const nextIdx = e.key === 'ArrowRight'
+        ? (currentIdx + 1) % tierKeys.length
+        : (currentIdx - 1 + tierKeys.length) % tierKeys.length;
+      const nextKey = tierKeys[nextIdx];
+      selectTier(nextKey);
+      document.getElementById('tab-' + nextKey).focus();
+    });
+
+    function updateCalcUI() {
+      const r = document.getElementById('calcRole').value;
+      const inp = document.getElementById('calcScore');
+      document.getElementById('calcOutput').style.display = 'none';
+      inp.value = '';
+      if (r === 'abit') {
+        document.getElementById('calcScoreLabel').textContent = 'ҰБТ балыңыз (0–140)';
+        inp.max = '140';
+        inp.step = '1';
+        inp.placeholder = 'Мысалы: 92';
+      } else {
+        document.getElementById('calcScoreLabel').textContent = 'Ағымдағы GPA балыңыз (0.0–4.0)';
+        inp.max = '4.0';
+        inp.step = '0.01';
+        inp.placeholder = 'Мысалы: 3.4';
+      }
+    }
+
+    function runEligibilityCalc() {
+      const r = document.getElementById('calcRole').value;
+      const v = parseFloat(document.getElementById('calcScore').value);
+      const out = document.getElementById('calcOutput');
+      out.style.display = 'block';
+
+      if (isNaN(v)) {
+        out.className = 'alert-box alert-err';
+        out.textContent = 'Көрсеткішті санмен енгізіңіз.';
+        return;
+      }
+
+      if (r === 'abit') {
+        if (v < 0 || v > 140) {
+          out.className = 'alert-box alert-err';
+          out.textContent = 'ҰБТ балы 0 мен 140 аралығында болуы тиіс.';
+        } else if (v >= CONFIG.THRESHOLDS.untMin) {
+          out.className = 'alert-box alert-ok';
+          out.textContent = `Сәйкес келеді: ҰБТ балыңыз (${v}) ең төменгі талаптан (${CONFIG.THRESHOLDS.untMin} балл) жоғары. GPA 3.0 талабы 1-семестрден кейін қойылады.`;
+        } else {
+          out.className = 'alert-box alert-warn';
+          out.textContent = `Ескерту: Мектеп бітірушілер үшін негізгі шек — ҰБТ ${CONFIG.THRESHOLDS.untMin} балл. Дегенмен өзін үздік санайтын кез келген үміткер өтініш бере алады.`;
+        }
+      } else {
+        if (v < 0 || v > 4.0) {
+          out.className = 'alert-box alert-err';
+          out.textContent = 'GPA 0.0 мен 4.0 аралығында болуы тиіс.';
+        } else if (v >= CONFIG.THRESHOLDS.gpaMin) {
+          out.className = 'alert-box alert-ok';
+          out.textContent = `Сәйкес келеді: GPA көрсеткішіңіз (${v}) талапқа (≥ ${CONFIG.THRESHOLDS.gpaMin.toFixed(1)}) сай келеді.`;
+        } else {
+          out.className = 'alert-box alert-warn';
+          out.textContent = `Ескерту: Студенттерге қойылатын негізгі талап — GPA ${CONFIG.THRESHOLDS.gpaMin.toFixed(1)}. Дегенмен өзін үздік санайтын үміткер ретінде өтініш қалдыра аласыз.`;
+        }
+      }
+    }
+
+    /* ТЕЛЕФОН ӨРІСІН КЕДЕРГІСІЗ ФОРМАТТАУ */
+    function formatPhone(v) {
+      const digitsOnly = String(v || '').replace(/\D/g, '');
+      if (!digitsOnly) return '';
+
+      let d = digitsOnly;
+      if (d.startsWith('8')) d = '7' + d.slice(1);
+      else if (!d.startsWith('7')) d = '7' + d;
+      d = d.slice(0, 11);
+
+      let res = '+7';
+      if (d.length > 1) res += ' (' + d.slice(1, 4);
+      if (d.length >= 4) res += ') ' + d.slice(4, 7);
+      if (d.length >= 7) res += '-' + d.slice(7, 9);
+      if (d.length >= 9) res += '-' + d.slice(9, 11);
+      return res;
+    }
+
+    ['fPhone', 'fParentPhone'].forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+
+      el.addEventListener('input', () => {
+        const currentVal = el.value;
+        if (!currentVal.trim()) return;
+        const formatted = formatPhone(currentVal);
+        if (formatted && currentVal !== formatted) {
+          el.value = formatted;
+        }
+      });
+    });
+
+    function getSelectedRole() {
+      return document.querySelector('input[name="role"]:checked')?.value || 'Абитуриент';
+    }
+
+    function getSelectedAdult() {
+      return document.querySelector('input[name="isAdult"]:checked')?.value || 'Иә';
+    }
+
+    function syncRoleSelection() {
+      const r = getSelectedRole();
+      document.getElementById('cardRoleAbit').classList.toggle('selected', r === 'Абитуриент');
+      document.getElementById('cardRoleStud').classList.toggle('selected', r === 'Студент');
+      document.getElementById('abitAcademicFields').style.display = r === 'Абитуриент' ? 'block' : 'none';
+      document.getElementById('studAcademicFields').style.display = r === 'Студент' ? 'block' : 'none';
+      document.getElementById('lblInstitution').textContent = r === 'Абитуриент'
+        ? '6. Түскісі келетін немесе түскен оқу орны *'
+        : '6. Оқу орнының атауы *';
+      checkSoftAcademicWarning();
+    }
+
+    function toggleCustomCity() {
+      document.getElementById('customCityWrap').style.display =
+        document.getElementById('fCitySelect').value === 'Басқа қала' ? 'flex' : 'none';
+    }
+
+    function syncAgeSelection() {
+      const adult = getSelectedAdult();
+      document.getElementById('cardAgeYes').classList.toggle('selected', adult === 'Иә');
+      document.getElementById('cardAgeNo').classList.toggle('selected', adult === 'Жоқ');
+      document.getElementById('parentFieldsWrap').style.display = adult === 'Жоқ' ? 'block' : 'none';
+    }
+
+    function checkSoftAcademicWarning() {
+      const r = getSelectedRole();
+      const w = document.getElementById('softAcademicWarn');
+      w.style.display = 'none';
+      if (r === 'Абитуриент') {
+        const unt = parseFloat(document.getElementById('fUnt').value);
+        if (!isNaN(unt) && unt >= 0 && unt < CONFIG.THRESHOLDS.untMin) {
+          w.style.display = 'block';
+          w.textContent = `Ескерту: Мектеп бітірушіге қойылатын негізгі талап — ҰБТ кемінде ${CONFIG.THRESHOLDS.untMin} балл. Дегенмен өтінішті жіберуді жалғастыра аласыз.`;
+        }
+      } else {
+        const gpa = parseFloat(document.getElementById('fGpa').value);
+        if (!isNaN(gpa) && gpa >= 0 && gpa < CONFIG.THRESHOLDS.gpaMin) {
+          w.style.display = 'block';
+          w.textContent = `Ескерту: Студенттерге қойылатын негізгі талап — GPA кемінде ${CONFIG.THRESHOLDS.gpaMin.toFixed(1)}. Дегенмен өтінішті жіберуді жалғастыра аласыз.`;
+        }
+      }
+    }
+
+    function setErr(id, msg) {
+      const el = document.getElementById(id);
+      const sp = document.getElementById('err-' + id);
+      if (el) {
+        el.classList.toggle('invalid', Boolean(msg));
+        if (msg) el.setAttribute('aria-invalid', 'true');
+        else el.removeAttribute('aria-invalid');
+      }
+      if (sp) sp.textContent = msg || '';
+    }
+
+    function validateStep(s) {
+      let first = null;
+      const mark = (id, msg) => {
+        setErr(id, msg);
+        if (!first) first = document.getElementById(id);
+      };
+
+      if (s === 1) {
+        ['fFullName', 'fPhone', 'fAddress'].forEach(id => setErr(id, ''));
+        if (document.getElementById('fFullName').value.trim().length < 3) mark('fFullName', 'Толық аты-жөніңізді жазыңыз.');
+        const phoneDigits = document.getElementById('fPhone').value.replace(/\D/g, '');
+        if (phoneDigits.length < 10) mark('fPhone', 'Телефон нөмірін толық енгізіңіз.');
+        if (document.getElementById('fAddress').value.trim().length < 5) mark('fAddress', 'Тұрғылықты мекенжайыңызды толық көрсетіңіз.');
+      }
+
+      if (s === 2) {
+        ['fCustomCity', 'fInstitution', 'fSpecialty', 'fUnt', 'fCourse', 'fGpa'].forEach(id => setErr(id, ''));
+        if (document.getElementById('fCitySelect').value === 'Басқа қала' && document.getElementById('fCustomCity').value.trim().length < 2) {
+          mark('fCustomCity', 'Оқу орны орналасқан қаланы жазыңыз.');
+        }
+        if (document.getElementById('fInstitution').value.trim().length < 2) mark('fInstitution', 'Оқу орнының атауын жазыңыз.');
+        if (document.getElementById('fSpecialty').value.trim().length < 2) mark('fSpecialty', 'Мамандық атауын жазыңыз.');
+
+        if (getSelectedRole() === 'Абитуриент') {
+          const rawUnt = document.getElementById('fUnt').value.trim();
+          const u = parseFloat(rawUnt);
+          if (rawUnt === '' || isNaN(u) || u < 0 || u > 140) mark('fUnt', 'ҰБТ балын 0 мен 140 аралығында енгізіңіз.');
+        } else {
+          if (!document.getElementById('fCourse').value) mark('fCourse', 'Курсыңызды таңдаңыз.');
+          const rawGpa = document.getElementById('fGpa').value.trim();
+          const g = parseFloat(rawGpa);
+          if (rawGpa === '' || isNaN(g) || g < 0 || g > 4.0) mark('fGpa', 'GPA балын 0.0 мен 4.0 аралығында енгізіңіз.');
+        }
+      }
+
+      if (s === 3) {
+        ['fParentName', 'fParentPhone', 'fParentConsent', 'fPrivacyConsent', 'fTruthConsent'].forEach(id => setErr(id, ''));
+        if (getSelectedAdult() === 'Жоқ') {
+          if (document.getElementById('fParentName').value.trim().length < 3) mark('fParentName', 'Ата-анаңыздың толық аты-жөнін жазыңыз.');
+          const pDigits = document.getElementById('fParentPhone').value.replace(/\D/g, '');
+          if (pDigits.length < 10) mark('fParentPhone', 'Ата-анаңыздың телефон нөмірін толық жазыңыз.');
+          if (!document.getElementById('fParentConsent').checked) mark('fParentConsent', 'Ата-ана келісімін белгілеу міндетті.');
+        }
+        if (!document.getElementById('fPrivacyConsent').checked) mark('fPrivacyConsent', 'Жеке деректерді өңдеуге келісім беру міндетті.');
+        if (!document.getElementById('fTruthConsent').checked) mark('fTruthConsent', 'Ақпараттың дұрыстығын растау міндетті.');
+      }
+
+      if (first) {
+        first.focus();
+        return false;
+      }
+      return true;
+    }
+
+    function collectFormData() {
+      const role = getSelectedRole();
+      const citySel = document.getElementById('fCitySelect').value;
+      const studyCity = citySel === 'Басқа қала' ? document.getElementById('fCustomCity').value.trim() : 'Шымкент';
+      const isAdult = getSelectedAdult();
+
+      return {
+        mode: CONFIG.INTAKE.open ? 'Негізгі қабылдау' : 'Алдын ала тіркелу',
+        role,
+        fullName: document.getElementById('fFullName').value.trim(),
+        phone: document.getElementById('fPhone').value.trim(),
+        address: document.getElementById('fAddress').value.trim(),
+        studyCity,
+        institution: document.getElementById('fInstitution').value.trim(),
+        specialty: document.getElementById('fSpecialty').value.trim(),
+        course: role === 'Абитуриент' ? '1' : document.getElementById('fCourse').value,
+        unt: role === 'Абитуриент' ? document.getElementById('fUnt').value.trim() : '—',
+        gpa: role === 'Студент' ? document.getElementById('fGpa').value.trim() : '—',
+        isAdult,
+        parentName: isAdult === 'Жоқ' ? document.getElementById('fParentName').value.trim() : '—',
+        parentPhone: isAdult === 'Жоқ' ? document.getElementById('fParentPhone').value.trim() : '—',
+        privacyConsent: 'Иә',
+        truthConsent: 'Иә'
+      };
+    }
+
+    function populateReviewStep() {
+      const d = collectFormData();
+      const rows = [
+        ['Өтінім режимі', d.mode],
+        ['Үміткер мәртебесі', d.role],
+        ['Аты-жөні', d.fullName],
+        ['Байланыс телефоны', d.phone],
+        ['Тұрғылықты мекенжайы', d.address],
+        ['Оқу орнының қаласы', d.studyCity],
+        ['Оқу орны', d.institution],
+        ['Мамандық', d.specialty],
+        ['Курс', d.course + (d.course !== '—' ? '-курс' : '')],
+        [d.role === 'Абитуриент' ? 'ҰБТ балы' : 'GPA балы', d.role === 'Абитуриент' ? d.unt : d.gpa],
+        ['18 жасқа толған ба?', d.isAdult]
+      ];
+      if (d.isAdult === 'Жоқ') {
+        rows.push(['Ата-анасының аты-жөні', d.parentName]);
+        rows.push(['Ата-анасының телефоны', d.parentPhone]);
+      }
+
+      document.getElementById('reviewSummaryTable').innerHTML = rows.map(([k, v]) => `
+        <tr>
+          <th scope="row">${escapeHTML(k)}</th>
+          <td>${escapeHTML(v)}</td>
+        </tr>
+      `).join('');
+
+      const endpointNotice = document.getElementById('endpointModeNotice');
+      if (!CONFIG.FORM_ENDPOINT) {
+        endpointNotice.style.display = 'block';
+        endpointNotice.textContent = 'Тест режимі: CONFIG.FORM_ENDPOINT бос болғандықтан деректер сыртқы серверге жіберілмейді.';
+      } else {
+        endpointNotice.style.display = 'none';
+      }
+    }
+
+    function renderStepUI() {
+      const titles = {
+        1: '1-қадам: Мәртебе және жеке деректер',
+        2: '2-қадам: Оқу орны және балл көрсеткіші',
+        3: '3-қадам: Жас мәртебесі және келісімдер',
+        4: '4-қадам: Деректерді тексеру және растау'
+      };
+      document.getElementById('stepTitleLabel').textContent = titles[currentStep];
+      document.getElementById('stepCountLabel').textContent = `${currentStep} / 4`;
+
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById('step-' + i).classList.toggle('active', i === currentStep);
+        document.getElementById('prog-' + i).className = 'progress-pill ' + (i < currentStep ? 'done' : (i === currentStep ? 'current' : ''));
+      }
+      document.getElementById('stepPrevBtn').style.visibility = currentStep > 1 ? 'visible' : 'hidden';
+      document.getElementById('stepNextBtn').style.display = currentStep < 4 ? 'inline-flex' : 'none';
+      document.getElementById('stepSubmitBtn').style.display = currentStep === 4 ? 'inline-flex' : 'none';
+
+      if (currentStep === 4) populateReviewStep();
+    }
+
+    function nextStep() {
+      if (validateStep(currentStep) && currentStep < 4) {
+        currentStep++;
+        renderStepUI();
+      }
+    }
+
+    function prevStep() {
+      if (currentStep > 1) {
+        currentStep--;
+        renderStepUI();
+      }
+    }
+
+    function resetStepperForm() {
+      document.getElementById('qosylForm').reset();
+      document.getElementById('qosylForm').style.display = 'block';
+      document.getElementById('submissionResultView').style.display = 'none';
+      currentStep = 1;
+      syncRoleSelection();
+      syncAgeSelection();
+      toggleCustomCity();
+      renderStepUI();
+    }
+
+    document.getElementById('qosylForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      if (!validateStep(1) || !validateStep(2) || !validateStep(3)) return;
+      if (document.getElementById('hpWebsite').value || (Date.now() - formOpenedTimestamp < 1500)) return;
+
+      const btn = document.getElementById('stepSubmitBtn');
+      const orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Жіберілуде…';
+
+      const payload = collectFormData();
+      const refId = 'KBF-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+      payload.referenceId = refId;
+
+      const resView = document.getElementById('submissionResultView');
+
+      if (!CONFIG.FORM_ENDPOINT) {
+        this.style.display = 'none';
+        resView.style.display = 'block';
+        resView.innerHTML = `
+          <div class="alert-box alert-warn" style="margin-bottom:20px">
+            <strong>Тест режимі: деректер жіберілмейді</strong><br>
+            CONFIG.FORM_ENDPOINT сілтемесі орнатылмағандықтан, анкета серверге сақталған жоқ.
+          </div>
+          <p style="color:var(--text-muted);font-size:0.93rem">
+            Үлгі ретінде құрылған өтінім нөмірі: <strong>${escapeHTML(refId)}</strong>.<br>
+            Google Apps Script сілтемесін қосқан соң өтінімдер Google Sheets кестесіне тікелей жазылады.
+          </p>
+          <button type="button" class="btn btn-outline" style="margin-top:14px" onclick="resetStepperForm()">Формаға қайта оралу</button>
+        `;
+        btn.disabled = false;
+        btn.textContent = orig;
+        return;
+      }
+
+      try {
+        const response = await fetch(CONFIG.FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        const resJson = await response.json();
+        if (!response.ok || resJson.status !== 'ok') {
+          throw new Error(resJson.message || 'Сервер жауабы расталмады.');
+        }
+
+        const finalRef = resJson.referenceId || refId;
+        const successHeading = CONFIG.INTAKE.open
+          ? 'Өтінішіңіз сәтті қабылданды!'
+          : 'Қабылдау ашылғанда сізге хабарласамыз';
+
+        this.style.display = 'none';
+        resView.style.display = 'block';
+        resView.innerHTML = `
+          <div class="alert-box alert-ok" style="margin-bottom:20px">
+            <strong style="font-size:1.1rem;display:block;margin-bottom:4px">${escapeHTML(successHeading)}</strong>
+            Сіздің өтінім нөміріңіз: <strong>${escapeHTML(finalRef)}</strong>
+          </div>
+          <div style="text-align:left;max-width:520px;margin:0 auto;font-size:0.92rem;color:var(--text-muted)">
+            <strong style="color:var(--navy);display:block;margin-bottom:6px">Келесі қадамдар:</strong>
+            1. Сайттағы бастапқы өтінішіңіз базада тіркелді.<br>
+            2. Іріктеудің 2-кезеңінде көрсетілген телефон нөміріңіз (${escapeHTML(payload.phone)}) бойынша құжат тапсыруға шақырамыз.<br>
+            3. Құжат тапсырған үміткерлер шешуші сұхбатқа өтеді.
+          </div>
+          <button type="button" class="btn btn-outline" style="margin-top:22px" onclick="resetStepperForm()">Жаңа өтініш толтыру</button>
+        `;
+      } catch (err) {
+        resView.style.display = 'block';
+        resView.innerHTML = `
+          <div class="alert-box alert-err">
+            Қате: Сервер өтінімді растамады (${escapeHTML(err.message)}). Интернет байланысын тексеріп, қайта көріңіз.
+          </div>
+        `;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = orig;
+      }
+    });
+
+    const dialog = document.getElementById('privacyDialog');
+    const openPrivacyBtn = document.getElementById('openPrivacyDialogBtn');
+    const closePrivacyBtn = document.getElementById('closePrivacyDialogBtn');
+
+    openPrivacyBtn?.addEventListener('click', () => {
+      lastFocusedElement = document.activeElement;
+      if (typeof dialog.showModal === 'function') dialog.showModal();
+      else dialog.setAttribute('open', 'open');
+      closePrivacyBtn?.focus();
+    });
+
+    function closePrivacyDialog() {
+      if (typeof dialog.close === 'function') dialog.close();
+      else dialog.removeAttribute('open');
+      if (lastFocusedElement) lastFocusedElement.focus();
+    }
+
+    closePrivacyBtn?.addEventListener('click', closePrivacyDialog);
+    dialog?.addEventListener('close', () => {
+      if (lastFocusedElement) lastFocusedElement.focus();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      initDynamicContent();
+      syncRoleSelection();
+      syncAgeSelection();
+      handleRouteChange();
+    });
+  </script>
+
+</body></html>
